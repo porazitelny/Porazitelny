@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Корзина — Porazitelny</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="cart">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">PORAZITELNY<span>Studio</span></a>
+      <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+          <li><a href="calculator.html" class="nav-link">Калькулятор размера</a></li>
+          <li><a href="profile.html" class="nav-link">Профиль</a></li>
+          <li>
+            <a href="cart.html" class="nav-link active nav-cart-link">
+              Корзина <span class="cart-count-badge" data-cart-count>0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h1>Корзина</h1>
+          <p>Проверьте состав заказа перед оформлением.</p>
+        </header>
+
+        <div class="cart-layout">
+          <section class="cart-items" aria-label="Товары в корзине">
+            <ul class="cart-list" id="cart-list">
+              <!-- Товары будут отрендерены через main.js -->
+            </ul>
+            <p class="cart-empty" id="cart-empty-message">Ваша корзина пуста.</p>
+          </section>
+
+          <aside class="cart-summary" aria-label="Итог по заказу">
+            <h2>Итог</h2>
+            <dl class="summary-row">
+              <dt>Товаров</dt>
+              <dd><span id="cart-items-count">0</span></dd>
+            </dl>
+            <dl class="summary-row">
+              <dt>Сумма</dt>
+              <dd><span id="cart-total">0 ₽</span></dd>
+            </dl>
+            <p class="summary-note">Доставка и налоги рассчитываются на этапе оплаты. Этот сайт демонстрационный.</p>
+            <button class="btn btn-primary btn-full" id="checkout-button">Оформить заказ</button>
+            <button class="btn btn-ghost btn-full" id="clear-cart-button">Очистить корзину</button>
+            <p class="summary-success" id="checkout-message" hidden>Спасибо! В демо-версии заказ не отправляется, но корзина очищена.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year></span> Porazitelny. Все права защищены.</p>
+      <p class="footer-meta">Корзина работает только в пределах этого браузера (localStorage).</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
+
+

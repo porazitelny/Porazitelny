@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Калькулятор размера — Porazitelny</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="calculator">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">PORAZITELNY<span>Studio</span></a>
+      <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+          <li><a href="calculator.html" class="nav-link active">Калькулятор размера</a></li>
+          <li><a href="profile.html" class="nav-link">Профиль</a></li>
+          <li>
+            <a href="cart.html" class="nav-link nav-cart-link">
+              Корзина <span class="cart-count-badge" data-cart-count>0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container size-layout">
+        <div class="size-form-panel">
+          <header class="section-header">
+            <h1>Калькулятор размера</h1>
+            <p>Введите свои замеры в сантиметрах — мы подскажем подходящий размер в нашей размерной сетке.</p>
+          </header>
+
+          <form id="size-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="bust">Обхват груди, см</label>
+                <input type="number" id="bust" name="bust" inputmode="decimal" min="70" max="140" required />
+                <p class="field-hint">Измерьте по наиболее выступающим точкам.</p>
+                <p class="field-error" data-error-for="bust"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="waist">Обхват талии, см</label>
+                <input type="number" id="waist" name="waist" inputmode="decimal" min="50" max="130" required />
+                <p class="field-hint">По самой узкой части талии.</p>
+                <p class="field-error" data-error-for="waist"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="hips">Обхват бёдер, см</label>
+                <input type="number" id="hips" name="hips" inputmode="decimal" min="80" max="150" required />
+                <p class="field-hint">По наиболее выступающим точкам бёдер.</p>
+                <p class="field-error" data-error-for="hips"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="sleeve">Длина рукава, см</label>
+                <input type="number" id="sleeve" name="sleeve" inputmode="decimal" min="50" max="80" required />
+                <p class="field-hint">От плечевого шва до запястья.</p>
+                <p class="field-error" data-error-for="sleeve"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="height">Рост, см</label>
+                <input type="number" id="height" name="height" inputmode="decimal" min="140" max="210" required />
+                <p class="field-hint">Без обуви, спина к стене.</p>
+                <p class="field-error" data-error-for="height"></p>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Рассчитать размер</button>
+          </form>
+
+          <p class="size-note">
+            Калькулятор подбирает размер по <strong>наибольшему значению</strong> среди обхватов груди, талии и бёдер,
+            чтобы посадка была комфортной.
+          </p>
+        </div>
+
+        <section class="size-result-panel" aria-label="Результаты расчёта размера">
+          <div id="size-result" class="size-result">
+            <p>Заполните форму, чтобы увидеть рекомендацию по размеру.</p>
+          </div>
+
+          <div class="size-table-wrapper">
+            <h2>Таблица размеров Porazitelny</h2>
+            <table class="size-table">
+              <thead>
+                <tr>
+                  <th>Размер</th>
+                  <th>Грудь, см</th>
+                  <th>Талия, см</th>
+                  <th>Бёдра, см</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-size-row="XS">
+                  <td>XS</td>
+                  <td>80–84</td>
+                  <td>60–64</td>
+                  <td>86–90</td>
+                </tr>
+                <tr data-size-row="S">
+                  <td>S</td>
+                  <td>84–88</td>
+                  <td>64–68</td>
+                  <td>90–94</td>
+                </tr>
+                <tr data-size-row="M">
+                  <td>M</td>
+                  <td>88–92</td>
+                  <td>68–72</td>
+                  <td>94–98</td>
+                </tr>
+                <tr data-size-row="L">
+                  <td>L</td>
+                  <td>92–96</td>
+                  <td>72–76</td>
+                  <td>98–102</td>
+                </tr>
+                <tr data-size-row="XL">
+                  <td>XL</td>
+                  <td>96–100</td>
+                  <td>76–80</td>
+                  <td>102–106</td>
+                </tr>
+                <tr data-size-row="XXL">
+                  <td>XXL</td>
+                  <td>100+</td>
+                  <td>80+</td>
+                  <td>106+</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year></span> Porazitelny. Все права защищены.</p>
+      <p class="footer-meta">Калькулятор даёт ориентировочную рекомендацию и не заменяет примерку.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
+
+

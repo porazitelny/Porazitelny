@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог — Porazitelny</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="catalog">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">PORAZITELNY<span>Studio</span></a>
+      <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="catalog.html" class="nav-link active">Каталог</a></li>
+          <li><a href="calculator.html" class="nav-link">Калькулятор размера</a></li>
+          <li><a href="profile.html" class="nav-link">Профиль</a></li>
+          <li>
+            <a href="cart.html" class="nav-link nav-cart-link">
+              Корзина <span class="cart-count-badge" data-cart-count>0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-with-sidebar">
+    <section class="section section-tight">
+      <div class="container">
+        <header class="section-header">
+          <h1>Каталог</h1>
+          <p>Базовая коллекция в тёмной палитре: худи, футболки, брюки и верхняя одежда.</p>
+        </header>
+        <div class="layout-grid">
+          <aside class="filters" aria-label="Фильтры каталога">
+            <h2 class="filters-title">Фильтры</h2>
+            <form id="filters-form">
+              <fieldset>
+                <legend>Категория</legend>
+                <label class="checkbox">
+                  <input type="radio" name="category" value="all" checked />
+                  <span>Все</span>
+                </label>
+                <label class="checkbox">
+                  <input type="radio" name="category" value="hoodie" />
+                  <span>Худи и свитшоты</span>
+                </label>
+                <label class="checkbox">
+                  <input type="radio" name="category" value="tshirt" />
+                  <span>Футболки</span>
+                </label>
+                <label class="checkbox">
+                  <input type="radio" name="category" value="pants" />
+                  <span>Брюки</span>
+                </label>
+                <label class="checkbox">
+                  <input type="radio" name="category" value="outerwear" />
+                  <span>Верхняя одежда</span>
+                </label>
+              </fieldset>
+
+              <fieldset>
+                <legend>Цвет</legend>
+                <label class="checkbox">
+                  <input type="radio" name="color" value="all" checked />
+                  <span>Все</span>
+                </label>
+                <label class="checkbox">
+                  <input type="radio" name="color" value="black" />
+                  <span>Чёрный</span>
+                </label>
+                <label class="checkbox">
+                  <input type="radio" name="color" value="gray" />
+                  <span>Серый</span>
+                </label>
+                <label class="checkbox">
+                  <input type="radio" name="color" value="white" />
+                  <span>Белый</span>
+                </label>
+              </fieldset>
+
+              <button type="reset" class="btn btn-ghost btn-full" id="reset-filters">
+                Сбросить фильтры
+              </button>
+            </form>
+          </aside>
+
+          <section class="catalog" aria-label="Список товаров">
+            <div class="catalog-toolbar">
+              <span class="catalog-count" data-catalog-count>0 товаров</span>
+            </div>
+            <div class="product-grid" id="catalog-grid">
+              <!-- Товары будут инициализированы из main.js для единообразия с корзиной -->
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year></span> Porazitelny. Все права защищены.</p>
+      <p class="footer-meta">Демо-каталог. Товары и цены вымышлены.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
+
+
